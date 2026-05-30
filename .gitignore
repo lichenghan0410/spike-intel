@@ -1,0 +1,13 @@
+# 只推送 spike 工装（脚本 + README）。下方都是 download.ps1 在 EliteBook 上
+# 本地生成/下载的产物，不进仓库。
+bin/
+models/
+openvino-ir/
+runtime/
+results/
+tmp/
+logs/
+__pycache__/
+*.pyc
+*.zip
+*.bin
